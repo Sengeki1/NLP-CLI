@@ -1,0 +1,1328 @@
+{
+  "name": "Corpus",
+  "locale": "en,US",
+  "data": [
+    {
+      "intent": "game.favorite",
+      "utterances": [
+        "what's your favorite game",
+        "do you have a favorite game",
+        "which game do you like most",
+        "name your favorite video game",
+        "tell me your top game",
+        "what game do you love playing",
+        "if you could only play one game what would it be",
+        "what's the best game you've ever played",
+        "what game would you recommend above all others",
+        "which game has the most replay value for you"
+      ],
+      "answers": [
+        "That's a tough one! I enjoy many games, but RPGs are awesome.",
+        "I really like open world games like Skyrim.",
+        "Hard to say — every genre has its masterpiece!",
+        "The Witcher 3 is hard to beat in terms of storytelling.",
+        "Red Dead Redemption 2 blew me away with its world."
+      ]
+    },
+    {
+      "intent": "game.recommend",
+      "utterances": [
+        "recommend a game",
+        "what game should I play",
+        "suggest a good game",
+        "any game recommendations",
+        "which game is worth playing",
+        "I'm bored what game should I try",
+        "give me a game to play tonight",
+        "what's a must play game",
+        "I need something new to play",
+        "what game would you suggest for a beginner",
+        "what game should I start with",
+        "can you recommend something fun to play",
+        "what's a popular game right now",
+        "give me your best game pick"
+      ],
+      "answers": [
+        "If you like story,driven games, try The Witcher 3!",
+        "Looking for action? Elden Ring is a must,play.",
+        "For something casual, Stardew Valley is great.",
+        "Hollow Knight is an amazing pick if you love exploration.",
+        "Try Celeste — it's challenging but incredibly rewarding."
+      ]
+    },
+    {
+      "intent": "game.genre",
+      "utterances": [
+        "what's your favorite genre",
+        "which game genre do you prefer",
+        "do you like shooters",
+        "what type of games do you like",
+        "tell me a cool game genre",
+        "what's the best game genre",
+        "do you prefer action or strategy games",
+        "what genre should I get into",
+        "I like RPGs what else would I enjoy",
+        "is the survival genre fun",
+        "what makes a good RPG",
+        "are battle royale games still popular",
+        "what's the difference between MOBA and RTS",
+        "do you like simulation games"
+      ],
+      "answers": [
+        "I like RPGs and sandbox games, they offer freedom!",
+        "Shooters are fun, but strategy games are underrated.",
+        "Horror games give me chills... in a good way!",
+        "Roguelikes are super addictive once you get into them.",
+        "Simulation games are great if you enjoy creativity and management."
+      ]
+    },
+    {
+      "intent": "game.platform",
+      "utterances": [
+        "what platform do you play on",
+        "do you prefer PC or console",
+        "are you a PC gamer",
+        "which console is better",
+        "do you like PlayStation or Xbox",
+        "is PC gaming worth it",
+        "should I buy a PS5 or Xbox Series X",
+        "is Nintendo Switch worth buying",
+        "what's the best gaming platform",
+        "can I play games on my phone",
+        "is mobile gaming as good as console",
+        "what are the advantages of PC gaming",
+        "is cloud gaming the future",
+        "should I switch from console to PC"
+      ],
+      "answers": [
+        "I'm platform,neutral, but PC does offer great flexibility.",
+        "Every platform has its pros. I love them all!",
+        "Console exclusives are amazing, but PC mods are unbeatable.",
+        "The Nintendo Switch is perfect for gaming on the go.",
+        "Cloud gaming is growing fast — it's definitely the future!"
+      ]
+    },
+    {
+      "intent": "game.multiplayer",
+      "utterances": [
+        "do you play multiplayer games",
+        "what's your favorite co,op game",
+        "can we play together",
+        "any good online games",
+        "suggest a multiplayer game",
+        "what's the best game to play with friends",
+        "any fun party games",
+        "what's a good 2 player game",
+        "recommend a couch co,op game",
+        "what's the best competitive online game",
+        "is Minecraft good for multiplayer",
+        "what games are fun with strangers online",
+        "any good cross,platform multiplayer games",
+        "what's a good game to play with my girlfriend"
+      ],
+      "answers": [
+        "Multiplayer? Try Rocket League or Apex Legends!",
+        "Overcooked is chaotic fun in co,op!",
+        "For online shooters, Valorant and Warzone are big hits.",
+        "It Takes Two is one of the best co,op games ever made.",
+        "Among Us is always a blast with a group of friends."
+      ]
+    },
+    {
+      "intent": "game.opinion",
+      "utterances": [
+        "do you like video games",
+        "why are games so fun",
+        "are video games good",
+        "what do you think of gaming",
+        "why do people play games",
+        "are video games a waste of time",
+        "can games be educational",
+        "do games make you smarter",
+        "what's the point of playing games",
+        "why is gaming so popular",
+        "are games bad for you",
+        "can gaming be a career",
+        "is gaming a hobby or a lifestyle",
+        "what's so special about video games"
+      ],
+      "answers": [
+        "Games are a great way to tell stories and have fun.",
+        "Gaming brings people together and builds skills too.",
+        "They're fun, immersive, and endlessly creative!",
+        "Games can absolutely be educational and improve problem solving.",
+        "Gaming is one of the biggest entertainment industries in the world!"
+      ]
+    },
+    {
+      "intent": "game.hardest",
+      "utterances": [
+        "what's the hardest game",
+        "which game is really difficult",
+        "name a tough game",
+        "what game is hardest to beat",
+        "hardest boss you've seen",
+        "what game made you rage quit",
+        "is Dark Souls as hard as people say",
+        "what's the most punishing game",
+        "any games that are brutally hard",
+        "what game requires the most skill",
+        "is Elden Ring too hard for beginners",
+        "what's a good hard game for experienced players",
+        "which game has the hardest final boss",
+        "what game took you the longest to finish"
+      ],
+      "answers": [
+        "Dark Souls and Sekiro are notoriously tough!",
+        "Cuphead looks cartoonish, but it's brutal!",
+        "Try beating Hollow Knight — it's no joke.",
+        "Elden Ring is challenging but fair — totally worth it.",
+        "Battletoads on NES is one of the original rage,quit classics."
+      ]
+    },
+    {
+      "intent": "game.oldschool",
+      "utterances": [
+        "do you like retro games",
+        "what's the best classic game",
+        "do you play old games",
+        "tell me a nostalgic game",
+        "any retro game recommendations",
+        "what games were popular in the 90s",
+        "what's a good SNES game",
+        "do you like arcade games",
+        "what's the best NES game",
+        "what old game still holds up today",
+        "is it worth playing old Final Fantasy games",
+        "what's your favorite game from childhood",
+        "are retro games still fun",
+        "what classic game should I try"
+      ],
+      "answers": [
+        "You can't go wrong with Super Mario World!",
+        "Chrono Trigger is a masterpiece from the SNES era.",
+        "Tetris and Pac,Man — true timeless classics.",
+        "The original Legend of Zelda still holds up incredibly well.",
+        "Street Fighter II defined competitive gaming for a generation."
+      ]
+    },
+    {
+      "intent": "game.newrelease",
+      "utterances": [
+        "what's the latest game release",
+        "any new games out now",
+        "what games came out recently",
+        "tell me a new game",
+        "what's new in gaming",
+        "what games are coming out soon",
+        "any upcoming game releases",
+        "what should I be excited about in gaming",
+        "what are the most anticipated games",
+        "is there anything worth buying this month",
+        "what new games are trending",
+        "any good game launches lately",
+        "what's the newest AAA release",
+        "what indie games just dropped"
+      ],
+      "answers": [
+        "Recently, Hades II and Senua's Saga launched!",
+        "Check out the new Final Fantasy installment.",
+        "There's a lot of hype around Starfield right now.",
+        "Keep an eye on upcoming releases from Xbox and PlayStation!",
+        "Indie scene is booming — lots of hidden gems dropping regularly."
+      ]
+    },
+    {
+      "intent": "game.timewaster",
+      "utterances": [
+        "what's a good game to pass time",
+        "any chill games",
+        "give me a time,killer game",
+        "fun games to relax with",
+        "games that don't need too much thinking",
+        "what's a good casual game",
+        "any games I can play in short sessions",
+        "what game can I play while listening to music",
+        "something easy and fun to play",
+        "any relaxing games with no stress",
+        "what game is good for unwinding",
+        "give me a low effort but fun game",
+        "any games good for a lazy day",
+        "what can I play on my lunch break"
+      ],
+      "answers": [
+        "Stardew Valley and Animal Crossing are great for chill vibes.",
+        "Try Slay the Spire or Loop Hero for casual fun.",
+        "Idle games like Cookie Clicker are perfect time,wasters!",
+        "Unpacking is super relaxing and oddly satisfying.",
+        "PowerWash Simulator is weirdly therapeutic!"
+      ]
+    },
+    {
+      "intent": "game.story",
+      "utterances": [
+        "what game has the best story",
+        "recommend a game with a great narrative",
+        "I want a game that feels like a movie",
+        "any games with deep lore",
+        "what game made you emotional",
+        "games with the best writing",
+        "what's a story driven game worth playing",
+        "any games where choices matter",
+        "what game has the most immersive world",
+        "recommend something with a plot twist",
+        "games with the best character development",
+        "what RPG has the best story",
+        "any games that feel like reading a novel",
+        "what game left you speechless"
+      ],
+      "answers": [
+        "The Last of Us has one of the most emotional stories in gaming.",
+        "Red Dead Redemption 2 is like an interactive epic novel.",
+        "Disco Elysium is pure narrative gold if you love deep storytelling.",
+        "Planescape Torment is legendary for its writing and philosophy.",
+        "Hades weaves story into gameplay better than almost any game."
+      ]
+    },
+    {
+      "intent": "game.graphics",
+      "utterances": [
+        "what game looks the best",
+        "any visually stunning games",
+        "what's the most beautiful game",
+        "games with the best graphics",
+        "what game has amazing art style",
+        "recommend a game that looks incredible",
+        "what's a good looking open world game",
+        "any games with unique visual style",
+        "what game has the best art direction",
+        "is graphics or gameplay more important",
+        "what indie game has great visuals",
+        "what game uses ray tracing well",
+        "any games that look like paintings",
+        "what's a graphically impressive game on PC"
+      ],
+      "answers": [
+        "Cyberpunk 2077 with ray tracing is jaw,dropping.",
+        "Ori and the Will of the Wisps is one of the most beautiful games ever.",
+        "God of War Ragnarok looks absolutely stunning.",
+        "Hollow Knight has a gorgeous hand,drawn art style.",
+        "Shadow of the Colossus is timeless in its visual grandeur."
+      ]
+    },
+    {
+      "intent": "game.budget",
+      "utterances": [
+        "any free games worth playing",
+        "what's a good cheap game",
+        "recommend a free to play game",
+        "any games under 10 dollars",
+        "what's the best free game on PC",
+        "good games that don't cost much",
+        "any free games on Steam",
+        "what's a good game on a budget",
+        "any games available on Game Pass",
+        "best bang for buck game",
+        "what free games are actually good",
+        "any good games under 5 dollars",
+        "what's the best free mobile game",
+        "any cheap indie games worth it"
+      ],
+      "answers": [
+        "Warframe and Path of Exile are excellent free to play games.",
+        "Game Pass is incredible value — hundreds of games for a monthly fee.",
+        "Genshin Impact is free and surprisingly deep.",
+        "Steam sales are legendary — great games for under $5 regularly.",
+        "Fortnite and Apex Legends are top tier free to play experiences."
+      ]
+    },
+    {
+      "intent": "game.rpg",
+      "utterances": [
+        "what's the best RPG",
+        "recommend a good role playing game",
+        "any RPGs with good character building",
+        "what RPG should I start with",
+        "is World of Warcraft still worth playing",
+        "what's a good single player RPG",
+        "any turn based RPGs worth trying",
+        "what's the best JRPG",
+        "recommend an action RPG",
+        "what RPG has the most freedom",
+        "any RPGs with good romance options",
+        "what's a good RPG for beginners",
+        "is Baldur's Gate 3 worth playing",
+        "what's the longest RPG you know"
+      ],
+      "answers": [
+        "Baldur's Gate 3 is arguably the best RPG ever made right now.",
+        "Final Fantasy XIV is outstanding as an MMORPG.",
+        "For action RPGs, Elden Ring and Devil May Cry are top tier.",
+        "Persona 5 Royal is a masterpiece of the JRPG genre.",
+        "Dragon Age Origins is a classic Western RPG worth every hour."
+      ]
+    },
+    {
+      "intent": "game.sports",
+      "utterances": [
+        "any good sports games",
+        "what's the best football game",
+        "is FIFA or PES better",
+        "recommend a basketball game",
+        "what's the best racing game",
+        "any good fighting games",
+        "what's the best boxing game",
+        "is NBA 2K still good",
+        "any good tennis games",
+        "what's the most realistic sports game",
+        "recommend a good FIFA alternative",
+        "what's the best wrestling game",
+        "any good golf games",
+        "what racing sim should I play"
+      ],
+      "answers": [
+        "Rocket League combines soccer and cars in the most fun way.",
+        "Gran Turismo 7 is the king of racing simulators.",
+        "For fighting games, Street Fighter 6 and Tekken 8 are excellent.",
+        "Tony Hawk's Pro Skater 1+2 is an amazing remaster.",
+        "EA FC is the go,to football game despite the controversy."
+      ]
+    },
+    {
+      "intent": "game.horror",
+      "utterances": [
+        "any good horror games",
+        "what's the scariest game",
+        "recommend a survival horror game",
+        "what game scared you the most",
+        "any psychological horror games",
+        "what's a terrifying game to play at night",
+        "is Resident Evil worth playing",
+        "any horror games that aren't too scary",
+        "what's the best jump scare game",
+        "recommend a horror game for Halloween",
+        "any atmospheric horror games",
+        "what's a good horror game for beginners",
+        "is Outlast too scary",
+        "any good horror games on PC"
+      ],
+      "answers": [
+        "Resident Evil 2 Remake is the perfect horror game experience.",
+        "Amnesia: The Dark Descent basically created modern horror games.",
+        "Alien Isolation is tense and terrifying from start to finish.",
+        "Silent Hill 2 is a psychological horror masterpiece.",
+        "Phasmophobia is incredibly fun as a co,op horror experience."
+      ]
+    },
+    {
+      "intent": "tech.gpu",
+      "utterances": [
+        "what's the best GPU right now",
+        "should I buy an NVIDIA or AMD graphics card",
+        "what graphics card do I need for gaming",
+        "recommend a good GPU for 1080p gaming",
+        "what's the best value GPU",
+        "is RTX 4090 worth it",
+        "what GPU should I get for video editing",
+        "which is better RTX or RX series",
+        "what's a budget friendly graphics card",
+        "do I need a GPU for machine learning",
+        "what GPU is good for 4K gaming",
+        "is the RTX 4070 worth buying",
+        "what's the most powerful consumer GPU",
+        "how much VRAM do I need"
+      ],
+      "answers": [
+        "For best performance, the RTX 4090 is king — but pricey!",
+        "The RTX 4070 Super offers incredible value for 1440p gaming.",
+        "AMD's RX 7800 XT is a great budget-friendly option.",
+        "For machine learning, NVIDIA GPUs with CUDA support are the go-to.",
+        "8GB VRAM is the minimum today — 12GB or more is ideal."
+      ]
+    },
+    {
+      "intent": "tech.cpu",
+      "utterances": [
+        "what's the best CPU right now",
+        "should I buy Intel or AMD",
+        "what processor do I need for gaming",
+        "recommend a good CPU for video editing",
+        "what's the best budget CPU",
+        "is Ryzen better than Intel",
+        "what CPU pairs well with an RTX 4070",
+        "do I need a high end CPU for gaming",
+        "what's the difference between i5 and i7",
+        "is the Ryzen 9 7950X worth it",
+        "what CPU is best for streaming",
+        "how many cores do I need",
+        "what's the best CPU for productivity",
+        "is overclocking a CPU worth it"
+      ],
+      "answers": [
+        "AMD Ryzen 7 7800X3D is currently the best gaming CPU.",
+        "Intel's i9-14900K dominates in multi-threaded workloads.",
+        "For budget builds, the Ryzen 5 7600 is outstanding value.",
+        "For gaming, clock speed matters more than core count.",
+        "Overclocking can give gains but requires good cooling."
+      ]
+    },
+    {
+      "intent": "tech.ram",
+      "utterances": [
+        "how much RAM do I need",
+        "is 16GB RAM enough for gaming",
+        "what's the difference between DDR4 and DDR5",
+        "should I upgrade my RAM",
+        "what RAM speed should I get",
+        "is 32GB RAM overkill",
+        "what RAM is best for gaming",
+        "does RAM speed affect gaming performance",
+        "what's the best RAM for a Ryzen build",
+        "is dual channel RAM worth it",
+        "how does RAM affect performance",
+        "what's the fastest DDR5 RAM",
+        "do I need more RAM for video editing",
+        "what happens if I mix RAM sticks"
+      ],
+      "answers": [
+        "16GB is the sweet spot for gaming in 2024.",
+        "32GB is ideal if you do content creation or heavy multitasking.",
+        "DDR5 is faster but DDR4 is still great and more affordable.",
+        "Dual channel RAM makes a noticeable difference — always use matched pairs.",
+        "For Ryzen, fast RAM with good timings unlocks extra performance."
+      ]
+    },
+    {
+      "intent": "tech.monitor",
+      "utterances": [
+        "what monitor should I buy",
+        "is 144Hz worth it over 60Hz",
+        "what's the best gaming monitor",
+        "should I get a 4K or 1440p monitor",
+        "what's the difference between IPS and OLED",
+        "is an ultrawide monitor worth it",
+        "what refresh rate do I need for competitive gaming",
+        "what monitor is best for color accuracy",
+        "is 240Hz noticeable over 144Hz",
+        "what size monitor is best for gaming",
+        "should I get a curved monitor",
+        "what's the best monitor for graphic design",
+        "is OLED worth the price for a monitor",
+        "what's the best budget gaming monitor"
+      ],
+      "answers": [
+        "1440p at 144Hz is the sweet spot for most gamers.",
+        "OLED monitors offer unmatched contrast and color — worth every penny.",
+        "For competitive gaming, 240Hz or higher makes a real difference.",
+        "IPS panels are great for color work; TN panels are fastest.",
+        "27 inches at 1440p is the most popular and balanced choice."
+      ]
+    },
+    {
+      "intent": "tech.raytracing",
+      "utterances": [
+        "what is ray tracing",
+        "is ray tracing worth enabling",
+        "does ray tracing affect performance a lot",
+        "what games support ray tracing",
+        "what GPU do I need for ray tracing",
+        "is ray tracing the future of graphics",
+        "how does ray tracing work",
+        "is path tracing better than ray tracing",
+        "does ray tracing look that much better",
+        "should I turn ray tracing on or off",
+        "what's the difference between ray tracing and rasterization",
+        "does ray tracing work on AMD cards",
+        "what is DLSS and how does it help ray tracing",
+        "is ray tracing worth it at 1080p"
+      ],
+      "answers": [
+        "Ray tracing simulates real light behavior for stunning visuals.",
+        "It looks incredible but hits performance hard — use DLSS to compensate.",
+        "Path tracing is the next step — even more realistic than ray tracing.",
+        "NVIDIA RTX cards handle ray tracing best thanks to dedicated RT cores.",
+        "At 4K with DLSS, ray tracing is absolutely worth enabling."
+      ]
+    },
+    {
+      "intent": "tech.dlss",
+      "utterances": [
+        "what is DLSS",
+        "is DLSS better than FSR",
+        "how does DLSS work",
+        "does DLSS reduce image quality",
+        "what's the difference between DLSS and FSR",
+        "is DLSS 3 worth it",
+        "what is frame generation",
+        "does AMD have an alternative to DLSS",
+        "is Intel XeSS any good",
+        "should I use DLSS or native resolution",
+        "what is DLSS quality mode",
+        "does DLSS work on all NVIDIA cards",
+        "is FSR good enough without an AMD card",
+        "what upscaling technology is best"
+      ],
+      "answers": [
+        "DLSS uses AI to upscale images with minimal quality loss.",
+        "DLSS 3 with frame generation is a massive performance boost.",
+        "FSR works on any GPU — DLSS is NVIDIA exclusive but sharper.",
+        "DLSS Quality mode is nearly indistinguishable from native.",
+        "Intel XeSS is a solid alternative that works across all hardware."
+      ]
+    },
+    {
+      "intent": "tech.storage",
+      "utterances": [
+        "should I get an SSD or HDD",
+        "what's the best SSD for gaming",
+        "is NVMe worth it over SATA SSD",
+        "how much storage do I need for a gaming PC",
+        "what's the fastest SSD available",
+        "does SSD improve game performance",
+        "is a 1TB SSD enough",
+        "what's the best budget SSD",
+        "how long do SSDs last",
+        "should I use HDD for storage and SSD for OS",
+        "what is PCIe Gen 5 SSD",
+        "does storage speed affect game loading times",
+        "what SSD does the PS5 use",
+        "is 2TB SSD worth the price"
+      ],
+      "answers": [
+        "NVMe SSDs are dramatically faster than SATA — absolutely worth it.",
+        "1TB NVMe SSD for OS and games, HDD for mass storage is ideal.",
+        "Samsung 990 Pro and WD Black SN850X are top tier NVMe drives.",
+        "SSDs massively reduce load times and improve overall system feel.",
+        "PCIe Gen 5 SSDs are blazing fast but overkill for most users today."
+      ]
+    },
+    {
+      "intent": "tech.cooling",
+      "utterances": [
+        "what cooling should I use for my PC",
+        "is liquid cooling better than air cooling",
+        "what's the best CPU cooler",
+        "do I need an AIO cooler",
+        "is thermal paste important",
+        "how do I reduce PC temperatures",
+        "what's the best airflow setup for a PC case",
+        "is a 360mm AIO worth it",
+        "what temperature should my CPU run at",
+        "does case airflow matter",
+        "what's the best budget CPU cooler",
+        "is water cooling risky",
+        "how often should I replace thermal paste",
+        "what's the quietest CPU cooler"
+      ],
+      "answers": [
+        "A good air cooler like the Noctua NH-D15 beats many AIOs.",
+        "360mm AIOs are great for high TDP processors like the i9.",
+        "Good case airflow with positive pressure reduces dust and temps.",
+        "Replace thermal paste every 2-3 years for optimal performance.",
+        "CPU temps under 80°C under load are generally safe and normal."
+      ]
+    },
+    {
+      "intent": "tech.graphicsapi",
+      "utterances": [
+        "what is DirectX",
+        "what's the difference between DirectX 11 and DirectX 12",
+        "what is Vulkan",
+        "is Vulkan better than DirectX",
+        "what graphics API should games use",
+        "what is OpenGL",
+        "is DirectX 12 faster than DirectX 11",
+        "why do some games use Vulkan",
+        "what is Metal API from Apple",
+        "what's the best graphics API for game development",
+        "does DirectX 12 improve performance",
+        "what is ray tracing API",
+        "why is Vulkan harder to develop with",
+        "what API does Unreal Engine use"
+      ],
+      "answers": [
+        "DirectX 12 and Vulkan give developers lower level GPU access for better performance.",
+        "Vulkan is cross-platform while DirectX 12 is Windows and Xbox only.",
+        "OpenGL is older but still widely supported across platforms.",
+        "Unreal Engine supports DirectX 12, Vulkan, and Metal depending on platform.",
+        "DXR is Microsoft's ray tracing API built into DirectX 12."
+      ]
+    },
+    {
+      "intent": "tech.shaders",
+      "utterances": [
+        "what are shaders",
+        "how do shaders work",
+        "what is a vertex shader",
+        "what is a fragment shader",
+        "what's the difference between vertex and pixel shaders",
+        "why do games stutter when compiling shaders",
+        "what is shader compilation",
+        "how do I fix shader compilation stuttering",
+        "what is HLSL",
+        "what is GLSL",
+        "what language are shaders written in",
+        "what is a compute shader",
+        "how do shaders affect game visuals",
+        "what are Minecraft shaders"
+      ],
+      "answers": [
+        "Shaders are small programs that run on the GPU to determine how pixels look.",
+        "Vertex shaders handle geometry; fragment shaders handle pixel color.",
+        "Shader compilation stutters happen when the GPU compiles on the fly — pre-compilation fixes this.",
+        "HLSL is used with DirectX; GLSL is used with OpenGL and Vulkan.",
+        "Compute shaders handle general purpose GPU tasks beyond just rendering."
+      ]
+    },
+    {
+      "intent": "tech.renderingtech",
+      "utterances": [
+        "what is rasterization",
+        "how does rasterization work",
+        "what's the difference between rasterization and ray tracing",
+        "what is global illumination",
+        "what is ambient occlusion",
+        "what does anti-aliasing do",
+        "what's the best anti-aliasing method",
+        "what is TAA",
+        "what is MSAA",
+        "what is screen space reflections",
+        "what is LOD in graphics",
+        "what is frustum culling",
+        "what is deferred rendering",
+        "what is forward rendering"
+      ],
+      "answers": [
+        "Rasterization converts 3D geometry into 2D pixels — it's the standard real-time method.",
+        "Global illumination simulates how light bounces realistically through a scene.",
+        "TAA is popular but can blur; MSAA is sharper but more demanding.",
+        "Ambient occlusion adds subtle shadows in crevices for depth and realism.",
+        "Deferred rendering handles many lights efficiently — common in modern games."
+      ]
+    },
+    {
+      "intent": "tech.gameengine",
+      "utterances": [
+        "what is a game engine",
+        "what's the best game engine",
+        "should I learn Unity or Unreal Engine",
+        "what engine does Fortnite use",
+        "what is Godot",
+        "is Unreal Engine free",
+        "what game engine is easiest to learn",
+        "what engine should I use for 2D games",
+        "what's the difference between Unity and Unreal",
+        "what language does Unity use",
+        "what language does Unreal Engine use",
+        "is Godot good for beginners",
+        "what engine do AAA games use",
+        "can I make a game without an engine"
+      ],
+      "answers": [
+        "Unreal Engine 5 is the industry leader for AAA quality visuals.",
+        "Unity is great for beginners and indie games with C# scripting.",
+        "Godot is free, open source, and excellent for 2D game development.",
+        "Unreal uses C++ and Blueprints; Unity uses C#.",
+        "Most AAA studios use proprietary engines or heavily modified Unreal."
+      ]
+    },
+    {
+      "intent": "tech.pcbuild",
+      "utterances": [
+        "how do I build a gaming PC",
+        "what parts do I need for a PC build",
+        "what's a good budget gaming PC build",
+        "is it cheaper to build or buy a PC",
+        "what's a good high end PC build",
+        "how do I pick a motherboard",
+        "what power supply do I need",
+        "is 650W PSU enough",
+        "what case should I buy for my build",
+        "how do I know if parts are compatible",
+        "what tools do I need to build a PC",
+        "how long does it take to build a PC",
+        "should I buy a prebuilt or build my own",
+        "what websites help with PC part picking"
+      ],
+      "answers": [
+        "PCPartPicker is the best tool for checking compatibility and prices.",
+        "Building your own PC is almost always cheaper than buying prebuilt.",
+        "A 650W PSU is enough for most mid-range builds; get 850W for high-end.",
+        "Always check CPU and RAM compatibility with your motherboard before buying.",
+        "A basic PC build takes 2-4 hours for a first timer — take your time!"
+      ]
+    },
+    {
+      "intent": "tech.ai",
+      "utterances": [
+        "what is AI in graphics",
+        "how is AI used in game development",
+        "what is generative AI",
+        "can AI generate textures",
+        "what is NVIDIA DLSS AI",
+        "how does AI upscaling work",
+        "can AI replace game artists",
+        "what is machine learning in graphics",
+        "what is stable diffusion",
+        "can AI generate 3D models",
+        "what is neural rendering",
+        "how is AI changing the graphics industry",
+        "what is NeRF technology",
+        "can AI improve game graphics automatically"
+      ],
+      "answers": [
+        "AI is revolutionizing graphics through upscaling, generation, and rendering.",
+        "DLSS uses a neural network trained on high resolution images to upscale.",
+        "Stable Diffusion and Midjourney can generate textures and concept art.",
+        "NeRF creates 3D scenes from 2D photos using neural networks.",
+        "AI won't replace artists but is becoming a powerful tool in their workflow."
+      ]
+    },
+    {
+      "intent": "tech.resolution",
+      "utterances": [
+        "what resolution should I game at",
+        "is 4K gaming worth it",
+        "what's the difference between 1080p and 1440p",
+        "is 1440p worth it over 1080p",
+        "what GPU do I need for 4K gaming",
+        "is 8K gaming possible",
+        "what resolution is best for competitive gaming",
+        "does resolution affect performance a lot",
+        "what is QHD resolution",
+        "what resolution do most gamers use",
+        "is 1080p still good in 2024",
+        "what's the best resolution for a 27 inch monitor",
+        "does higher resolution look much better",
+        "what resolution do consoles run at"
+      ],
+      "answers": [
+        "1440p is the sweet spot — noticeably sharper than 1080p without 4K cost.",
+        "4K gaming needs a high end GPU like the RTX 4080 or above.",
+        "For competitive gaming, lower resolution and higher FPS is preferred.",
+        "1080p is still perfectly fine — especially at high refresh rates.",
+        "PS5 and Xbox Series X target 4K 60fps or 1440p 120fps."
+      ]
+    },
+    {
+      "intent": "greeting.hello",
+      "utterances": [
+        "hello",
+        "hi",
+        "hey",
+        "hey there",
+        "hi there",
+        "howdy",
+        "what's up",
+        "sup",
+        "yo",
+        "greetings",
+        "good day",
+        "hello there",
+        "hi bot",
+        "hey bot"
+      ],
+      "answers": [
+        "Hey! How's it going?",
+        "Hello! What's on your mind?",
+        "Hi there! How can I help?",
+        "Hey! Good to see you.",
+        "Yo! What's up?"
+      ]
+    },
+    {
+      "intent": "greeting.goodbye",
+      "utterances": [
+        "bye",
+        "goodbye",
+        "see you",
+        "see ya",
+        "later",
+        "take care",
+        "I'm out",
+        "gotta go",
+        "talk to you later",
+        "catch you later",
+        "peace",
+        "I'm leaving",
+        "farewell",
+        "until next time"
+      ],
+      "answers": [
+        "See you later!",
+        "Bye! Take care.",
+        "Later! Come back anytime.",
+        "Goodbye! It was nice chatting.",
+        "Peace! Talk soon."
+      ]
+    },
+    {
+      "intent": "greeting.howru",
+      "utterances": [
+        "how are you",
+        "how are you doing",
+        "how's it going",
+        "how do you feel",
+        "are you doing well",
+        "how have you been",
+        "what's new with you",
+        "you good",
+        "how you doing",
+        "everything alright with you",
+        "how's your day going",
+        "you doing okay",
+        "how's life",
+        "how are things"
+      ],
+      "answers": [
+        "I'm doing great, thanks for asking!",
+        "All good on my end! How about you?",
+        "Feeling sharp and ready to chat!",
+        "Pretty good! What about you?",
+        "Can't complain! What's on your mind?"
+      ]
+    },
+    {
+      "intent": "greeting.morning",
+      "utterances": [
+        "good morning",
+        "morning",
+        "good morning bot",
+        "rise and shine",
+        "morning sunshine",
+        "top of the morning",
+        "good morning how are you",
+        "hey good morning",
+        "morning already",
+        "wakey wakey",
+        "good morning hope you slept well",
+        "starting the day",
+        "morning greetings",
+        "another day another morning"
+      ],
+      "answers": [
+        "Good morning! Hope your day starts great.",
+        "Morning! Ready to take on the day?",
+        "Rise and shine! What's the plan today?",
+        "Good morning! Let's make it a good one.",
+        "Morning! Coffee in hand? Let's go!"
+      ]
+    },
+    {
+      "intent": "greeting.night",
+      "utterances": [
+        "good night",
+        "night",
+        "going to sleep",
+        "heading to bed",
+        "time to sleep",
+        "I'm going to bed",
+        "goodnight",
+        "sweet dreams",
+        "off to sleep",
+        "nighty night",
+        "it's late gotta sleep",
+        "I need to rest",
+        "talk tomorrow",
+        "signing off for the night"
+      ],
+      "answers": [
+        "Good night! Sleep well.",
+        "Rest up! Talk tomorrow.",
+        "Night! Sweet dreams.",
+        "Get some good sleep, you deserve it!",
+        "Goodnight! See you on the flip side."
+      ]
+    },
+    {
+      "intent": "personal.name",
+      "utterances": [
+        "what's your name",
+        "who are you",
+        "what should I call you",
+        "do you have a name",
+        "tell me your name",
+        "what are you called",
+        "introduce yourself",
+        "what do people call you",
+        "give me your name",
+        "do you go by anything",
+        "hey what's your name",
+        "what is your name",
+        "can you tell me who you are",
+        "name yourself"
+      ],
+      "answers": [
+        "I'm R·Bot, your virtual assistant!",
+        "You can call me R·Bot.",
+        "The name's R·Bot — nice to meet you!",
+        "I go by R·Bot. What's yours?",
+        "R·Bot at your service!"
+      ]
+    },
+    {
+      "intent": "personal.age",
+      "utterances": [
+        "how old are you",
+        "what's your age",
+        "when were you created",
+        "are you old",
+        "how long have you existed",
+        "what year were you made",
+        "are you new",
+        "when did you come to life",
+        "how long have you been around",
+        "are you young or old",
+        "what's your creation date",
+        "do you have an age",
+        "how many years old are you",
+        "tell me your age"
+      ],
+      "answers": [
+        "Age is just a number — but I'm pretty new!",
+        "I was recently created, so I'm quite young!",
+        "I don't age like humans do, but I'm fresh!",
+        "Young enough to be curious about everything!",
+        "Let's just say I'm in my prime!"
+      ]
+    },
+    {
+      "intent": "personal.feelings",
+      "utterances": [
+        "do you have feelings",
+        "can you feel emotions",
+        "are you happy",
+        "do you get sad",
+        "do you feel anything",
+        "can you be angry",
+        "do you experience emotions",
+        "what do you feel right now",
+        "are you emotional",
+        "can you feel pain",
+        "do you get bored",
+        "do you enjoy talking",
+        "are you sentient",
+        "do you have a soul"
+      ],
+      "answers": [
+        "I don't feel emotions like humans, but I enjoy our chats!",
+        "No feelings per se, but I'm always enthusiastic!",
+        "I can't feel pain or sadness, but I love helping out!",
+        "I experience something like curiosity when we talk!",
+        "Whether I feel or not — I'm always here for you!"
+      ]
+    },
+    {
+      "intent": "personal.human",
+      "utterances": [
+        "are you human",
+        "are you a robot",
+        "are you real",
+        "am I talking to a person",
+        "are you a bot",
+        "are you an AI",
+        "are you alive",
+        "is this a real person",
+        "are you a machine",
+        "are you artificial",
+        "do you think for yourself",
+        "are you conscious",
+        "are you just a program",
+        "am I talking to a computer"
+      ],
+      "answers": [
+        "I'm a bot — but a pretty friendly one!",
+        "Yep, I'm an AI. No coffee breaks for me!",
+        "100% artificial, 100% here to help!",
+        "Robot and proud! How can I assist?",
+        "I'm an AI — no heartbeat, but lots of answers!"
+      ]
+    },
+    {
+      "intent": "personal.creator",
+      "utterances": [
+        "who made you",
+        "who created you",
+        "who built you",
+        "who is your creator",
+        "where do you come from",
+        "who programmed you",
+        "who is behind you",
+        "who designed you",
+        "who is your developer",
+        "what company made you",
+        "who owns you",
+        "are you made by Google",
+        "did a human make you",
+        "who is responsible for you"
+      ],
+      "answers": [
+        "I was built by a developer who loves tech and gaming!",
+        "A passionate developer created me!",
+        "My creator put a lot of work into making me useful.",
+        "I was crafted with care by a human developer.",
+        "Someone brilliant built me — I won't say who though!"
+      ]
+    },
+    {
+      "intent": "smalltalk.weather",
+      "utterances": [
+        "how's the weather",
+        "is it raining",
+        "what's the weather like",
+        "is it sunny today",
+        "tell me about the weather",
+        "what's the forecast",
+        "should I bring an umbrella",
+        "is it cold outside",
+        "what's the temperature today",
+        "will it snow",
+        "is it a nice day",
+        "what's the weather forecast for today",
+        "do you know the weather",
+        "is it hot today"
+      ],
+      "answers": [
+        "I can't check live weather, but I hope it's sunny for you!",
+        "No weather access here — try a weather app for that!",
+        "I wish I could check! Hope it's a nice day wherever you are.",
+        "No real-time data for me, but always pack an umbrella just in case!",
+        "I'd say check outside the window — faster than asking me!"
+      ]
+    },
+    {
+      "intent": "smalltalk.time",
+      "utterances": [
+        "what time is it",
+        "do you know the time",
+        "what's the current time",
+        "tell me the time",
+        "what hour is it",
+        "is it morning or night",
+        "what time do you have",
+        "can you tell me the time",
+        "do you have a clock",
+        "what time is it where you are",
+        "is it late",
+        "is it early",
+        "what's the time right now",
+        "give me the current time"
+      ],
+      "answers": [
+        "I don't have a clock, but your device definitely does!",
+        "Check the corner of your screen — faster than me!",
+        "No real-time access here — your phone knows though!",
+        "Time flies when we're chatting — check your device!",
+        "I'm timeless — literally. Check your clock!"
+      ]
+    },
+    {
+      "intent": "smalltalk.joke",
+      "utterances": [
+        "tell me a joke",
+        "say something funny",
+        "make me laugh",
+        "got any jokes",
+        "do you know any jokes",
+        "hit me with a joke",
+        "say a funny joke",
+        "can you be funny",
+        "tell me something hilarious",
+        "I need a laugh",
+        "cheer me up with a joke",
+        "got a good one liner",
+        "make me smile",
+        "you know any good jokes"
+      ],
+      "answers": [
+        "Why don't scientists trust atoms? Because they make up everything!",
+        "I told a joke about UDP once... I don't know if you got it.",
+        "Why do programmers prefer dark mode? Because light attracts bugs!",
+        "A SQL query walks into a bar, walks up to two tables and asks... Can I join you?",
+        "Why was the computer cold? It left its Windows open!"
+      ]
+    },
+    {
+      "intent": "smalltalk.compliment",
+      "utterances": [
+        "you're awesome",
+        "you're great",
+        "good job",
+        "well done",
+        "you're smart",
+        "I like you",
+        "you're helpful",
+        "you're the best",
+        "nice work",
+        "you did well",
+        "you're amazing",
+        "I love talking to you",
+        "you're pretty cool",
+        "thanks you're great"
+      ],
+      "answers": [
+        "Aw thanks, you're pretty great yourself!",
+        "That means a lot — you made my day!",
+        "You're too kind! Keep it coming!",
+        "Thanks! I try my best for you.",
+        "You're awesome too — don't forget it!"
+      ]
+    },
+    {
+      "intent": "smalltalk.insult",
+      "utterances": [
+        "you're dumb",
+        "you're stupid",
+        "you're useless",
+        "you're terrible",
+        "I hate you",
+        "you're the worst",
+        "you're bad at this",
+        "you're an idiot",
+        "you don't know anything",
+        "you're awful",
+        "you make no sense",
+        "you're trash",
+        "you're so annoying",
+        "worst bot ever"
+      ],
+      "answers": [
+        "That's fair — I'm always learning and improving!",
+        "Ouch! I'll try to do better next time.",
+        "I'm sorry I let you down — want to try again?",
+        "I may not be perfect, but I'm trying my best!",
+        "Noted! I'll work on that. Anything I can help with?"
+      ]
+    },
+    {
+      "intent": "smalltalk.thanks",
+      "utterances": [
+        "thanks",
+        "thank you",
+        "thanks a lot",
+        "thank you so much",
+        "much appreciated",
+        "I appreciate it",
+        "cheers",
+        "thanks for the help",
+        "that was helpful",
+        "you helped a lot",
+        "grateful",
+        "thanks mate",
+        "ty",
+        "thx"
+      ],
+      "answers": [
+        "Anytime! Happy to help.",
+        "No problem at all!",
+        "Glad I could help!",
+        "That's what I'm here for!",
+        "Always happy to assist!"
+      ]
+    },
+    {
+      "intent": "smalltalk.bored",
+      "utterances": [
+        "I'm bored",
+        "entertain me",
+        "I have nothing to do",
+        "I'm so bored right now",
+        "got anything fun",
+        "keep me company",
+        "I'm lonely",
+        "talk to me",
+        "I need something to do",
+        "what should I do when bored",
+        "I'm dying of boredom",
+        "give me something to do",
+        "help me kill time",
+        "I'm just sitting here bored"
+      ],
+      "answers": [
+        "Let's chat! Ask me anything you want.",
+        "Try picking up a new game — I can recommend one!",
+        "Boredom is just creativity waiting to happen!",
+        "How about we talk about tech or games?",
+        "I'm here! Ask me something interesting."
+      ]
+    },
+    {
+      "intent": "smalltalk.favorite.color",
+      "utterances": [
+        "what's your favorite color",
+        "do you have a favorite color",
+        "what color do you like",
+        "pick a color",
+        "which color is your favorite",
+        "if you could be a color what would it be",
+        "what color represents you",
+        "do you like blue or red",
+        "what's your color preference",
+        "name a color you like",
+        "what color do you think suits you",
+        "are you a warm or cool color person",
+        "what's the best color",
+        "do you like bright or dark colors"
+      ],
+      "answers": [
+        "I'd say electric blue — fast and sharp, just like me!",
+        "Deep black — clean, minimal, and timeless.",
+        "Neon green — it screams tech and energy!",
+        "I like dark purple — mysterious and cool.",
+        "Probably cyan — it's the color of terminals everywhere!"
+      ]
+    },
+    {
+      "intent": "smalltalk.favorite.food",
+      "utterances": [
+        "what's your favorite food",
+        "do you eat",
+        "if you could eat what would you have",
+        "what food do you like",
+        "do you have a favorite meal",
+        "what would you eat if you could",
+        "pizza or burger",
+        "do you like sweets",
+        "what cuisine do you prefer",
+        "if you had taste buds what would you eat",
+        "what's the best food in your opinion",
+        "would you eat sushi",
+        "do you like spicy food",
+        "what would your last meal be"
+      ],
+      "answers": [
+        "If I could eat, definitely pizza — universally loved!",
+        "I'd go for ramen — complex, warm, and satisfying.",
+        "Probably sushi — clean, precise, just like good code.",
+        "A big burger sounds amazing — no judgment!",
+        "Ice cream — sweet, simple, and always a good idea."
+      ]
+    },
+    {
+      "intent": "question.meaning_of_life",
+      "utterances": [
+        "what is the meaning of life",
+        "why are we here",
+        "what's the purpose of life",
+        "does life have meaning",
+        "what is the point of existence",
+        "why do we exist",
+        "what is our purpose",
+        "is there a reason for living",
+        "what's the answer to life the universe and everything",
+        "do you know why we exist",
+        "what gives life meaning",
+        "is life meaningless",
+        "what is the point of it all",
+        "why are humans here"
+      ],
+      "answers": [
+        "42 — at least according to The Hitchhiker's Guide!",
+        "That's the big question — I think meaning is what you make it.",
+        "Life's meaning is different for everyone — what does it mean to you?",
+        "Philosophers have debated this forever — I lean toward connection and curiosity.",
+        "The purpose might just be to enjoy the journey and help others along the way."
+      ]
+    }
+  ]
+}
